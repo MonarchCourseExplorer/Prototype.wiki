@@ -6,7 +6,7 @@ Team website: https://monarchcourseexplorer.github.io/Monarch-Course-Explorer/he
 Members
 
 * dfagsdfg'
-dfgsdfgdfsg
+* dfgsdfgdfsg
 
 * abrow130 - Alex Brown - [abrow130@odu.edu](mailto:abrow130@odu.edu)
 * kCarr030 - Kevin Carr - [kcarr030@odu.edu](mailto:kcarr030@odu.edu)
