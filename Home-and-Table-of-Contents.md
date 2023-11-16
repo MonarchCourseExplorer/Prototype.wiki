@@ -1,3 +1,5 @@
+Home and Table of Contents
+
 Monarch-Course-Explorer
 Old Dominion University's CS411W - Team Silver Senior Project: Monarch Course Explorer Fall 2023
 
@@ -15,6 +17,12 @@ Members
 * philewj - Phillip Wilson - [pwils008@odu.edu](mailto:pwils008@odu.edu)
 
 Monarch Course Explorer is a moderated platform where students can provide and view feedback about courses, view automatic comparisons between semesters and teachers, and access and upload syllabi.
+
+Table of Contents:
+
+Test 1
+
+Test 2
 
 
 
